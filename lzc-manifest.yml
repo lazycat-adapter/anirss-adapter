@@ -3,10 +3,10 @@ application:
   multi_instance: false
   routes:
     - /=http://ani-rss.dev.libr.anirss.lzcapp:7789/
-
 services:
   ani-rss:
-    image: registry.lazycat.cloud/aixinyin/wushuo894/ani-rss:94d4353fecae471e
+    # upstream: docker.io/wushuo894/ani-rss:v4.1.6@sha256:bb83ec8c2f84563311bf73793994e51f7010ab62c66572316b55883234ae12e1
+    image: registry.lazycat.cloud/peter/wushuo894/ani-rss:740bf17a66117c6b
     environment:
       - PORT=7789
       - CONFIG=/config
@@ -16,6 +16,5 @@ services:
       - /lzcapp/var/Media:/Media
     setup_script: |
       sh /lzcapp/pkg/content/backup/backup.sh
-
 ext_config:
   enable_document_access: true

@@ -1,13 +1,11 @@
 package: dev.libr.anirss
-version: 4.1.4
+version: 4.1.6
 name: ANIRSS
 description: 自动番剧下载，支持 qBittorrent、aria2、Transmission。
 author: libr
 license: GPL-2.0
 homepage: https://github.com/wushuo894/ani-rss
-
 min_os_version: "1.5.0"
-
 locales:
   zh-CN:
     name: anirss
@@ -15,7 +13,6 @@ locales:
   en-US:
     name: anirss
     description: Automated anime series downloading with support for qBittorrent, aria2, and Transmission.
-
 permissions:
   required:
     - net.internet

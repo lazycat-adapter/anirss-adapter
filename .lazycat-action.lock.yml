@@ -1,0 +1,24 @@
+version: 2
+source:
+    kind: git
+    version: 4.1.6
+    ref: refs/tags/v4.1.6
+    revision: dbe001877a023868f3479e4153f9ef300f06aede
+    tag: v4.1.6
+fingerprint: sha256:1cc856d04dc730e36286c88f56f056f7d8b5affcdcb0caf65ad8348f2a095b6b
+status: packaged
+images:
+    - id: ani-rss
+      source_ref: docker.io/wushuo894/ani-rss:v4.1.6@sha256:bb83ec8c2f84563311bf73793994e51f7010ab62c66572316b55883234ae12e1
+      source_digest: sha256:bb83ec8c2f84563311bf73793994e51f7010ab62c66572316b55883234ae12e1
+      runtime_ref: registry.lazycat.cloud/peter/wushuo894/ani-rss:740bf17a66117c6b
+application:
+    package: dev.libr.anirss
+    version: 4.1.6
+    lpk_sha256: 5eb7e72fc6dab527a586253a23bf097d09f83c3c072a3ed4b7f3583b58abe627
+    changelog: |-
+        Upstream 4.1.6
+        ### 功能与体验优化
+
+        - fix(ui): 修复批量添加与关键词设置弹窗层级被遮挡的问题
+packaged_at: 2026-12-25T19:18:42.068351128Z
