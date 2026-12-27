@@ -6,7 +6,7 @@ source:
     revision: 74ef25d441efc21052f0f368268f597538f195d0
     tag: v4.1.7
 fingerprint: sha256:79b0196a7e7ed136d13df040982d02bdef24bc4abd90e761101f4f3d47a90534
-status: packaged
+status: submitted
 images:
     - id: ani-rss
       source_ref: docker.io/wushuo894/ani-rss:v4.1.7@sha256:2c6bad4b2769770910976b8b9d5e3baaf901722fe7a944962c2ee381fbeb5c15
@@ -37,3 +37,17 @@ reviews:
       created_at: 2026-12-25T19:18:58.506Z
       submitted_at: 2026-12-25T19:18:58.645027109Z
       checked_at: 2026-12-26T07:13:02.708587129Z
+    - id: 26488
+      source:
+        kind: git
+        version: 4.1.7
+        ref: refs/tags/v4.1.7
+        revision: 74ef25d441efc21052f0f368268f597538f195d0
+        tag: v4.1.7
+      fingerprint: sha256:79b0196a7e7ed136d13df040982d02bdef24bc4abd90e761101f4f3d47a90534
+      application_version: 4.1.7
+      lpk_sha256: 92fdc9dd1bc7afb1dbbb539977722d91991e2ca570c73a52c96c81a5fba113bc
+      status: waiting
+      created_at: 2026-12-27T18:28:58.091Z
+      submitted_at: 2026-12-27T18:28:58.253721482Z
+      checked_at: 2026-12-27T18:28:58.253722153Z
