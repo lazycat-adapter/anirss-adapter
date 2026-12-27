@@ -5,8 +5,8 @@ application:
     - /=http://ani-rss.dev.libr.anirss.lzcapp:7789/
 services:
   ani-rss:
-    # upstream: docker.io/wushuo894/ani-rss:v4.1.6@sha256:bb83ec8c2f84563311bf73793994e51f7010ab62c66572316b55883234ae12e1
-    image: registry.lazycat.cloud/peter/wushuo894/ani-rss:740bf17a66117c6b
+    # upstream: docker.io/wushuo894/ani-rss:v4.1.7@sha256:2c6bad4b2769770910976b8b9d5e3baaf901722fe7a944962c2ee381fbeb5c15
+    image: registry.lazycat.cloud/peter/wushuo894/ani-rss:f2739dcb5770db3a
     environment:
       - PORT=7789
       - CONFIG=/config

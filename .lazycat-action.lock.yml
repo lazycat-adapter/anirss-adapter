@@ -1,27 +1,27 @@
 version: 2
 source:
     kind: git
-    version: 4.1.6
-    ref: refs/tags/v4.1.6
-    revision: dbe001877a023868f3479e4153f9ef300f06aede
-    tag: v4.1.6
-fingerprint: sha256:1cc856d04dc730e36286c88f56f056f7d8b5affcdcb0caf65ad8348f2a095b6b
-status: submitted
+    version: 4.1.7
+    ref: refs/tags/v4.1.7
+    revision: 74ef25d441efc21052f0f368268f597538f195d0
+    tag: v4.1.7
+fingerprint: sha256:79b0196a7e7ed136d13df040982d02bdef24bc4abd90e761101f4f3d47a90534
+status: packaged
 images:
     - id: ani-rss
-      source_ref: docker.io/wushuo894/ani-rss:v4.1.6@sha256:bb83ec8c2f84563311bf73793994e51f7010ab62c66572316b55883234ae12e1
-      source_digest: sha256:bb83ec8c2f84563311bf73793994e51f7010ab62c66572316b55883234ae12e1
-      runtime_ref: registry.lazycat.cloud/peter/wushuo894/ani-rss:740bf17a66117c6b
+      source_ref: docker.io/wushuo894/ani-rss:v4.1.7@sha256:2c6bad4b2769770910976b8b9d5e3baaf901722fe7a944962c2ee381fbeb5c15
+      source_digest: sha256:2c6bad4b2769770910976b8b9d5e3baaf901722fe7a944962c2ee381fbeb5c15
+      runtime_ref: registry.lazycat.cloud/peter/wushuo894/ani-rss:f2739dcb5770db3a
 application:
     package: dev.libr.anirss
-    version: 4.1.6
-    lpk_sha256: 5eb7e72fc6dab527a586253a23bf097d09f83c3c072a3ed4b7f3583b58abe627
+    version: 4.1.7
+    lpk_sha256: 92fdc9dd1bc7afb1dbbb539977722d91991e2ca570c73a52c96c81a5fba113bc
     changelog: |-
-        Upstream 4.1.6
+        Upstream 4.1.7
         ### 功能与体验优化
 
-        - fix(ui): 修复批量添加与关键词设置弹窗层级被遮挡的问题
-packaged_at: 2026-12-25T19:18:42.068351128Z
+        - fix: 修复完结跨卷迁移时 ANI-RSS 提前移动仍在 qBittorrent 队列中的文件（[#769](https://github.com/wushuo894/ani-rss/issues/769)）
+packaged_at: 2026-12-27T18:28:39.184708654Z
 reviews:
     - id: 26294
       source:
