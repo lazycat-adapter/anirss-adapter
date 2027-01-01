@@ -1,29 +1,30 @@
 version: 2
 source:
     kind: git
-    version: 4.1.8
-    ref: refs/tags/v4.1.8
-    revision: dfdf82d23d6c1a7afa312529d8984bb803b2e88f
-    tag: v4.1.8
-fingerprint: sha256:f96525e164280e01a47d302bae5fcb50bbe6725aa2380488d83d9703fd286f94
-status: submitted
+    version: 4.1.9
+    ref: refs/tags/v4.1.9
+    revision: 7ae4a126933e0273b8200674d3c10faf40d6713e
+    tag: v4.1.9
+fingerprint: sha256:0146e966e20b6132979a4ffc13629cfcc6368a73e2f37d4f0d340d567cb50fb1
+status: packaged
 images:
     - id: ani-rss
-      source_ref: docker.io/wushuo894/ani-rss:v4.1.8@sha256:318e636b64ae8c268f92ea31f160b71cb5529a7c8b10f2035ef735e48fdf508e
-      source_digest: sha256:318e636b64ae8c268f92ea31f160b71cb5529a7c8b10f2035ef735e48fdf508e
-      runtime_ref: registry.lazycat.cloud/peter/wushuo894/ani-rss:dc146a8b7b7a0060
+      source_ref: docker.io/wushuo894/ani-rss:v4.1.9@sha256:8b7b8cd99826f617af6a64c223cb6d59e3d75bc143719b4d28b3b08f659cb0cd
+      source_digest: sha256:8b7b8cd99826f617af6a64c223cb6d59e3d75bc143719b4d28b3b08f659cb0cd
+      runtime_ref: registry.lazycat.cloud/peter/wushuo894/ani-rss:66e662753be382a5
 application:
     package: dev.libr.anirss
-    version: 4.1.8
-    lpk_sha256: 2b906c47fe5c604f84a3d8fdc1dd76a85ec1f6a22cc1e2f36a6b98967b2f33ec
+    version: 4.1.9
+    lpk_sha256: 98c41ba918c305ea6a560599b1f8a8825e2175e2da05e47cf131141acb62cafb
     changelog: |-
-        Upstream 4.1.8
+        Upstream 4.1.9
         ### 功能与体验优化
 
-        - fix: 修复保存设置时可能覆盖 Bangumi OAuth 令牌的问题，授权期间保留当前设置页签（[#772](https://github.com/wushuo894/ani-rss/issues/772)）
-        - fix(ui): 修复 Windows 下使用 Edge 打开 ANI-RSS 时，窗口最小化后立即弹回的问题（[#771](https://github.com/wushuo894/ani-rss/issues/771)）
-        - fix: 添加订阅时，AniBT 和蜜柑的季度列表统一按从新到旧排列（[#770](https://github.com/wushuo894/ani-rss/issues/770)）
-packaged_at: 2027-01-01T08:10:26.921896397Z
+        - 蜜柑番剧目录、详情和字幕组资源改用官方 API v1，关键词搜索适配新版网站。展开番剧时会自动加载所有分页的资源。
+        - 蜜柑季度列表从 2020 年冬季覆盖至下一季度，按从新到旧排列，默认选中当前季度。
+        - 蜜柑目录和搜索结果隐藏暂无字幕组的番剧，同时隐藏空的星期页签。
+        - 修复部分蜜柑订阅缺少 Bangumi 链接时无法获取条目 ID 的问题。
+packaged_at: 2027-01-01T20:51:06.206680088Z
 reviews:
     - id: 26294
       source:
