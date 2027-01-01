@@ -1,27 +1,29 @@
 version: 2
 source:
     kind: git
-    version: 4.1.7
-    ref: refs/tags/v4.1.7
-    revision: 74ef25d441efc21052f0f368268f597538f195d0
-    tag: v4.1.7
-fingerprint: sha256:79b0196a7e7ed136d13df040982d02bdef24bc4abd90e761101f4f3d47a90534
-status: submitted
+    version: 4.1.8
+    ref: refs/tags/v4.1.8
+    revision: dfdf82d23d6c1a7afa312529d8984bb803b2e88f
+    tag: v4.1.8
+fingerprint: sha256:f96525e164280e01a47d302bae5fcb50bbe6725aa2380488d83d9703fd286f94
+status: packaged
 images:
     - id: ani-rss
-      source_ref: docker.io/wushuo894/ani-rss:v4.1.7@sha256:2c6bad4b2769770910976b8b9d5e3baaf901722fe7a944962c2ee381fbeb5c15
-      source_digest: sha256:2c6bad4b2769770910976b8b9d5e3baaf901722fe7a944962c2ee381fbeb5c15
-      runtime_ref: registry.lazycat.cloud/peter/wushuo894/ani-rss:f2739dcb5770db3a
+      source_ref: docker.io/wushuo894/ani-rss:v4.1.8@sha256:318e636b64ae8c268f92ea31f160b71cb5529a7c8b10f2035ef735e48fdf508e
+      source_digest: sha256:318e636b64ae8c268f92ea31f160b71cb5529a7c8b10f2035ef735e48fdf508e
+      runtime_ref: registry.lazycat.cloud/peter/wushuo894/ani-rss:dc146a8b7b7a0060
 application:
     package: dev.libr.anirss
-    version: 4.1.7
-    lpk_sha256: 92fdc9dd1bc7afb1dbbb539977722d91991e2ca570c73a52c96c81a5fba113bc
+    version: 4.1.8
+    lpk_sha256: 2b906c47fe5c604f84a3d8fdc1dd76a85ec1f6a22cc1e2f36a6b98967b2f33ec
     changelog: |-
-        Upstream 4.1.7
+        Upstream 4.1.8
         ### 功能与体验优化
 
-        - fix: 修复完结跨卷迁移时 ANI-RSS 提前移动仍在 qBittorrent 队列中的文件（[#769](https://github.com/wushuo894/ani-rss/issues/769)）
-packaged_at: 2026-12-27T18:28:39.184708654Z
+        - fix: 修复保存设置时可能覆盖 Bangumi OAuth 令牌的问题，授权期间保留当前设置页签（[#772](https://github.com/wushuo894/ani-rss/issues/772)）
+        - fix(ui): 修复 Windows 下使用 Edge 打开 ANI-RSS 时，窗口最小化后立即弹回的问题（[#771](https://github.com/wushuo894/ani-rss/issues/771)）
+        - fix: 添加订阅时，AniBT 和蜜柑的季度列表统一按从新到旧排列（[#770](https://github.com/wushuo894/ani-rss/issues/770)）
+packaged_at: 2027-01-01T08:10:26.921896397Z
 reviews:
     - id: 26294
       source:
